@@ -29,7 +29,6 @@ my-base-fullstack/
 ├── package.json # Root package.json for managing the entire repo
 └── README.md # This documentation
 └── .gitignore
-
 ````[cite: 1]
 
 ---
