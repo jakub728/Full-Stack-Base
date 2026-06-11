@@ -1,35 +1,43 @@
+# 🚀 TypeScript Full-Stack Base Template
+
+Your universal starter template for rapidly building Full-Stack applications. This architecture is based on separate directories for Frontend and Backend within a single repository (Monorepo-style), fully typed using TypeScript.
+
+---
+
+## 📂 Project Structure
+
+```text
 my-base-fullstack/
-├── backend/ # REST API (Express + TypeScript)
-│ ├── src/
-│ │ ├── config/ # Environment variables, database configs
-│ │ ├── middleware/ # Auth, error handling, validation (Zod)
-│ │ ├── models/ # Database schemas / Models
-│ │ ├── routes/ # API route definitions
-│ │ ├── types/ # Custom TS types for backend
-│ │ └── app.ts # Application entry point
-│ ├── .env.example
-│ ├── package.json
-│ └── tsconfig.json
+├── backend/                  # REST API (Express + TypeScript)
+│   ├── src/
+│   │   ├── config/          # Environment variables, database configs
+│   │   ├── middleware/      # Auth, error handling, validation (Zod)
+│   │   ├── models/          # Database schemas / Models
+│   │   ├── routes/          # API route definitions
+│   │   ├── types/           # Custom TS types for backend
+│   │   └── app.ts           # Application entry point
+│   ├── .env.example
+│   ├── package.json
+│   └── tsconfig.json
 │
-├── frontend/ # User Interface (React + Vite + TS)
-│ ├── src/
-│ │ ├── assets/ # Images, static assets, icons
-│ │ ├── components/ # Global, reusable UI components
-│ │ ├── context/ # Global state (e.g., AuthContext)
-│ │ ├── hooks/ # Custom React hooks
-│ │ ├── pages/ # Page components / Views
-│ │ ├── types/ # TS type declarations for frontend
-│ │ ├── utils/ # Helper functions and utilities
-│ │ ├── App.tsx
-│ │ └── main.tsx
-│ ├── .env.example
-│ ├── package.json
-│ └── tsconfig.json
+├── frontend/                 # User Interface (React + Vite + TS)
+│   ├── src/
+│   │   ├── assets/          # Images, static assets, icons
+│   │   ├── components/      # Global, reusable UI components
+│   │   ├── context/         # Global state (e.g., AuthContext)
+│   │   ├── hooks/           # Custom React hooks
+│   │   ├── pages/           # Page components / Views
+│   │   ├── types/           # TS type declarations for frontend
+│   │   ├── utils/           # Helper functions and utilities
+│   │   ├── App.tsx
+│   │   └── main.tsx
+│   ├── .env.example
+│   ├── package.json
+│   └── tsconfig.json
 │
-├── package.json # Root package.json for managing the entire repo
-└── README.md # This documentation
-└── .gitignore
-````[cite: 1]
+├── .gitignore                # Global Git ignore file
+├── package.json              # Root package.json for managing the entire repo
+└── README.md                 # This documentation
 
 ---
 
